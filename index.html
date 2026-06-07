@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Firalis Export — Сухофрукты и орехи из Узбекистана оптом</title>
+<meta name="description" content="Firalis Export — прямые поставки сухофруктов и орехов из Узбекистана оптом. Арахис, курага, изюм, грецкий орех, миндаль."/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --accent:#e07820;
+  --accent2:#f59a3e;
+  --dark:#1a1a1a;
+  --text:#333;
+  --text2:#777;
+  --white:#fff;
+  --bg:#f9f7f4;
+  --bg2:#fff;
+  --border:#e8e2d9;
+  --card:#fff;
+  --shadow:0 2px 16px rgba(0,0,0,.08);
+  --shadow2:0 8px 40px rgba(0,0,0,.13);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito Sans',sans-serif;color:var(--text);background:var(--white);line-height:1.6;overflow-x:hidden}
+
+/* ── TOPBAR ── */
+.topbar{
+  background:#2b2b2b;
+  height:38px;display:flex;align-items:center;justify-content:space-between;
+  padding:0 6%;font-size:.78rem;
+}
+.tb-contacts{display:flex;gap:22px}
+.tb-contacts a{
+  color:rgba(255,255,255,.7);text-decoration:none;
+  display:flex;align-items:center;gap:6px;transition:color .2s;
+}
+.tb-contacts a:hover{color:#fff}
+.tb-contacts svg{width:13px;height:13px;fill:currentColor}
+.tb-langs{display:flex;gap:4px}
+.tb-lang{
+  background:none;border:1px solid rgba(255,255,255,.2);
+  color:rgba(255,255,255,.5);font-size:.72rem;font-weight:700;
+  padding:2px 9px;border-radius:3px;cursor:pointer;transition:all .2s;
+}
+.tb-lang.on,.tb-lang:hover{color:#fff;border-color:rgba(255,255,255,.5)}
+
+/* ── HEADER ── */
+header{
+  position:sticky;top:0;z-index:999;
+  background:#fff;
+  border-bottom:1px solid var(--border);
+  padding:0 6%;height:70px;
+  display:flex;align-items:center;justify-content:space-between;
+  box-shadow:0 1px 12px rgba(0,0,0,.05);
+}
+.h-logo{display:flex;align-items:center;text-decoration:none;gap:0}
+nav{display:flex;align-items:center;gap:0}
+nav ul{display:flex;list-style:none}
+nav ul li{position:relative}
+nav ul li a{
+  display:flex;align-items:center;gap:4px;
+  color:var(--text);text-decoration:none;
+  font-size:.88rem;font-weight:700;letter-spacing:.2px;
+  padding:0 16px;height:70px;
+  border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+nav ul li a:hover,nav ul li a.cur{color:var(--accent);border-bottom-color:var(--accent)}
+nav ul li a .arr{width:11px;height:11px;fill:currentColor;transition:transform .2s}
+nav ul li:hover a .arr{transform:rotate(180deg)}
+.dropdown{
+  display:none;position:absolute;top:100%;left:0;
+  background:#fff;border:1px solid var(--border);
+  border-top:2px solid var(--accent);
+  min-width:240px;padding:6px 0;
+  box-shadow:var(--shadow2);border-radius:0 0 10px 10px;z-index:200;
+}
+nav ul li:hover .dropdown{display:block}
+.dropdown a{
+  display:block;padding:9px 20px;
+  color:var(--text);font-size:.84rem;font-weight:600;
+  text-decoration:none;border-bottom:none!important;height:auto!important;
+  transition:background .15s,color .15s;
+}
+.dropdown a:hover{background:var(--bg);color:var(--accent)}
+.h-btn{
+  background:var(--accent);color:#fff;
+  font-size:.84rem;font-weight:800;letter-spacing:.3px;
+  padding:11px 24px;border-radius:6px;text-decoration:none;
+  transition:background .2s,transform .15s;white-space:nowrap;border:none;cursor:pointer;
+}
+.h-btn:hover{background:#c96a10;transform:translateY(-1px)}
+
+/* ── HERO ── */
+.hero{
+  position:relative;height:88vh;min-height:520px;overflow:hidden;
+  display:flex;align-items:center;
+}
+.hero-slides{position:absolute;inset:0;display:flex}
+.hero-slide{
+  position:absolute;inset:0;opacity:0;
+  transition:opacity 1.2s ease;
+  background-size:cover;background-position:center;
+}
+.hero-slide.active{opacity:1}
+.hero-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(15,10,5,.8) 0%,rgba(15,10,5,.45) 55%,rgba(15,10,5,.15) 100%);
+}
+.hero-inner{position:relative;z-index:2;padding:0 6%;max-width:680px}
+.hero-label{
+  display:inline-block;
+  background:var(--accent);color:#fff;
+  font-size:.72rem;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;
+  padding:5px 16px;border-radius:20px;margin-bottom:24px;
+}
+.hero h1{
+  font-family:'Montserrat',sans-serif;
+  font-size:clamp(2.2rem,5vw,3.8rem);
+  font-weight:900;line-height:1.12;color:#fff;margin-bottom:22px;
+}
+.hero h1 em{color:var(--accent2);font-style:normal}
+.hero-claims{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
+.claim{
+  display:flex;align-items:center;gap:7px;
+  color:rgba(255,255,255,.92);font-size:.85rem;font-weight:600;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  padding:7px 14px;border-radius:30px;backdrop-filter:blur(4px);
+}
+.claim::before{content:'✓';color:var(--accent2);font-weight:900}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:13px 26px;border-radius:6px;
+  font-family:'Nunito Sans',sans-serif;
+  font-size:.92rem;font-weight:800;text-decoration:none;
+  border:2px solid transparent;cursor:pointer;transition:all .25s;
+}
+.btn-fill{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn-fill:hover{background:#c96a10;border-color:#c96a10;transform:translateY(-2px)}
+.btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-line:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.btn svg{width:18px;height:18px;fill:currentColor;flex-shrink:0}
+/* Dots */
+.hero-dots{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:3}
+.dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.35);cursor:pointer;transition:all .3s}
+.dot.active{background:#fff;width:24px;border-radius:4px}
+
+/* ── SHARED ── */
+.section{padding:88px 6%}
+.section-bg{background:var(--bg)}
+.sec-top{text-align:center;margin-bottom:52px}
+.sec-tag{
+  font-size:.72rem;font-weight:800;letter-spacing:3px;text-transform:uppercase;
+  color:var(--accent);margin-bottom:10px;display:block;
+}
+.sec-h{
+  font-family:'Montserrat',sans-serif;
+  font-size:clamp(1.7rem,3vw,2.5rem);
+  font-weight:800;color:var(--dark);margin-bottom:12px;line-height:1.2;
+}
+.sec-h span{color:var(--accent)}
+.sec-p{font-size:.97rem;color:var(--text2);max-width:560px;margin:0 auto;line-height:1.7}
+
+/* ── CATALOG ── */
+.cat-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+  gap:22px;
+}
+.cat-card{
+  background:var(--card);border:1px solid var(--border);
+  border-radius:10px;overflow:hidden;
+  cursor:pointer;transition:box-shadow .3s,transform .3s;
+}
+.cat-card:hover{box-shadow:var(--shadow2);transform:translateY(-5px)}
+.cat-card-img{position:relative;height:210px;overflow:hidden;background:#f0ebe3}
+.cat-card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.cat-card:hover .cat-card-img img{transform:scale(1.06)}
+.cat-tag{
+  position:absolute;top:10px;left:10px;
+  background:var(--accent);color:#fff;
+  font-size:.66rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;
+  padding:3px 10px;border-radius:12px;
+}
+.cat-card-body{padding:16px 18px 18px}
+.cat-name{
+  font-family:'Montserrat',sans-serif;
+  font-size:.98rem;font-weight:800;color:var(--dark);margin-bottom:3px;
+}
+.cat-sub{font-size:.78rem;color:var(--text2);margin-bottom:13px}
+.cat-specs{border-top:1px solid var(--border);padding-top:13px;display:flex;flex-direction:column;gap:7px}
+.spec-row{display:flex;justify-content:space-between;align-items:center;font-size:.78rem}
+.spec-k{color:var(--text2);font-weight:600}
+.spec-v{font-weight:700;color:var(--text)}
+.cat-foot{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-top:13px;padding-top:13px;border-top:1px solid var(--border);
+}
+.cat-price{font-family:'Montserrat',sans-serif;font-size:.92rem;font-weight:800;color:var(--accent)}
+.spec-link{
+  display:inline-flex;align-items:center;gap:5px;
+  color:var(--accent);font-size:.75rem;font-weight:700;
+  text-decoration:none;border:1px solid var(--accent);
+  padding:4px 12px;border-radius:20px;transition:all .2s;
+}
+.spec-link:hover{background:var(--accent);color:#fff}
+.spec-link svg{width:12px;height:12px;fill:currentColor}
+
+/* ── DELIVERY ── */
+.del-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.del-item{
+  background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:28px 22px;
+  display:flex;flex-direction:column;gap:10px;
+  transition:border-color .25s,box-shadow .25s;
+}
+.del-item:hover{border-color:var(--accent);box-shadow:0 4px 24px rgba(224,120,32,.12)}
+.del-icon{font-size:1.8rem}
+.del-item h3{font-family:'Montserrat',sans-serif;font-size:.92rem;font-weight:800;color:var(--dark)}
+.del-item p{font-size:.82rem;color:var(--text2);line-height:1.6}
+
+/* ── ABOUT ── */
+.about-wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.about-imgs{position:relative;height:430px}
+.about-main-img{
+  position:absolute;top:0;left:0;right:80px;bottom:0;
+  border-radius:10px;overflow:hidden;
+  box-shadow:var(--shadow2);
+}
+.about-main-img img{width:100%;height:100%;object-fit:cover}
+.about-small-img{
+  position:absolute;bottom:30px;right:0;
+  width:160px;height:130px;
+  border-radius:10px;overflow:hidden;
+  border:4px solid #fff;
+  box-shadow:var(--shadow2);
+}
+.about-small-img img{width:100%;height:100%;object-fit:cover}
+.about-year-badge{
+  position:absolute;top:20px;right:12px;
+  background:var(--accent);color:#fff;
+  font-family:'Montserrat',sans-serif;
+  font-size:.7rem;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;
+  padding:7px 16px;border-radius:6px;
+}
+.about-text p{font-size:.93rem;color:var(--text2);line-height:1.8;margin-bottom:22px}
+.check-list{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:28px}
+.check-list li{
+  display:flex;align-items:flex-start;gap:10px;
+  font-size:.88rem;color:var(--text);font-weight:600;
+}
+.check-list li::before{
+  content:'✓';flex-shrink:0;
+  width:20px;height:20px;border-radius:50%;
+  background:var(--accent);color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:.65rem;font-weight:900;margin-top:1px;
+}
+.about-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.a-n{background:var(--bg);border-radius:8px;padding:14px 16px;text-align:center}
+.a-n strong{font-family:'Montserrat',sans-serif;font-size:1.5rem;font-weight:900;color:var(--accent);display:block}
+.a-n span{font-size:.74rem;color:var(--text2);font-weight:600}
+
+/* ── ADVANTAGES ── */
+.adv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.adv-item{
+  background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:28px 24px;transition:all .3s;
+}
+.adv-item:hover{border-color:var(--accent);box-shadow:var(--shadow);transform:translateY(-3px)}
+.adv-num{
+  font-family:'Montserrat',sans-serif;
+  font-size:1.6rem;font-weight:900;color:rgba(224,120,32,.15);
+  margin-bottom:10px;display:block;
+}
+.adv-item h3{font-family:'Montserrat',sans-serif;font-size:.92rem;font-weight:800;color:var(--dark);margin-bottom:8px}
+.adv-item p{font-size:.82rem;color:var(--text2);line-height:1.65}
+
+/* ── CERTS ── */
+.certs-section{background:#2b2b2b}
+.certs-section .sec-h{color:#fff}
+.certs-section .sec-p{color:rgba(255,255,255,.6)}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.cert-item{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);
+  border-radius:10px;padding:24px 18px;text-align:center;transition:background .25s;
+}
+.cert-item:hover{background:rgba(255,255,255,.1)}
+.cert-item .ci{font-size:2rem;margin-bottom:12px;display:block}
+.cert-item h3{font-size:.84rem;font-weight:800;color:var(--accent2);margin-bottom:6px}
+.cert-item p{font-size:.76rem;color:rgba(255,255,255,.55);line-height:1.5}
+
+/* ── GALLERY ── */
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  grid-template-rows:200px 200px;
+  gap:10px;
+}
+.gallery-item{border-radius:8px;overflow:hidden;cursor:pointer}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.gallery-item:hover img{transform:scale(1.08)}
+.gallery-item.big{grid-column:span 2;grid-row:span 2}
+
+/* ── CTA ── */
+.cta-band{
+  background:var(--accent);padding:72px 6%;text-align:center;
+}
+.cta-band h2{font-family:'Montserrat',sans-serif;font-size:clamp(1.7rem,3.5vw,2.5rem);font-weight:900;color:#fff;margin-bottom:12px}
+.cta-band p{color:rgba(255,255,255,.9);font-size:.97rem;margin-bottom:32px;max-width:500px;margin-left:auto;margin-right:auto}
+.cta-btns{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.btn-white{background:#fff;color:var(--accent);border-color:#fff}
+.btn-white:hover{background:var(--bg);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
+
+/* ── CONTACT ── */
+.contact-wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:start}
+.c-list{display:flex;flex-direction:column;gap:20px;margin-bottom:32px}
+.c-row{display:flex;align-items:flex-start;gap:14px}
+.c-ico{
+  width:44px;height:44px;border-radius:8px;background:var(--accent);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:1rem;
+}
+.c-row strong{display:block;font-size:.72rem;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:var(--text2);margin-bottom:3px}
+.c-row a,.c-row span{font-size:.93rem;font-weight:700;color:var(--dark);text-decoration:none}
+.c-row a:hover{color:var(--accent)}
+.soc-btns{display:flex;gap:10px;flex-wrap:wrap}
+.soc-btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:11px 22px;border-radius:6px;
+  font-size:.84rem;font-weight:800;text-decoration:none;transition:all .22s;
+}
+.soc-wa{background:#25D366;color:#fff}.soc-wa:hover{background:#1eb956;transform:translateY(-1px)}
+.soc-tg{background:#0088cc;color:#fff}.soc-tg:hover{background:#0077b3;transform:translateY(-1px)}
+.soc-btn svg{width:17px;height:17px;fill:#fff;flex-shrink:0}
+
+/* Form */
+.c-form{background:var(--bg);border-radius:12px;padding:32px}
+.c-form h3{font-family:'Montserrat',sans-serif;font-size:1.15rem;font-weight:800;color:var(--dark);margin-bottom:20px}
+.fg{margin-bottom:12px}
+.fg label{display:block;font-size:.76rem;font-weight:700;color:var(--text2);letter-spacing:.3px;margin-bottom:5px}
+.fg input,.fg select,.fg textarea{
+  width:100%;padding:11px 13px;
+  border:1.5px solid var(--border);border-radius:6px;
+  font-family:'Nunito Sans',sans-serif;font-size:.88rem;
+  color:var(--text);background:#fff;outline:none;
+  transition:border-color .2s;
+}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--accent)}
+.fg textarea{height:85px;resize:none}
+.fg-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.f-sub{
+  width:100%;padding:13px;border:none;border-radius:6px;
+  background:var(--accent);color:#fff;
+  font-family:'Nunito Sans',sans-serif;font-size:.92rem;font-weight:800;
+  cursor:pointer;transition:all .22s;margin-top:4px;
+}
+.f-sub:hover{background:#c96a10;transform:translateY(-1px)}
+
+/* ── FOOTER ── */
+footer{background:#222;padding:52px 6% 24px}
+.foot-top{
+  display:grid;grid-template-columns:1.8fr 1fr 1fr 1fr;
+  gap:36px;padding-bottom:36px;
+  border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:24px;
+}
+.foot-logo{margin-bottom:14px;display:block}
+.foot-desc{font-size:.82rem;color:rgba(255,255,255,.45);line-height:1.7;max-width:270px;margin-bottom:18px}
+.foot-soc{display:flex;gap:8px}
+.fs{
+  width:34px;height:34px;border-radius:6px;
+  background:rgba(255,255,255,.07);
+  display:flex;align-items:center;justify-content:center;
+  text-decoration:none;transition:background .2s;
+}
+.fs:hover{background:var(--accent)}
+.fs svg{width:15px;height:15px;fill:rgba(255,255,255,.65)}
+.foot-col h4{
+  font-size:.7rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;
+  color:rgba(255,255,255,.38);margin-bottom:14px;
+}
+.foot-col ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.foot-col ul a{color:rgba(255,255,255,.65);text-decoration:none;font-size:.83rem;font-weight:600;transition:color .2s}
+.foot-col ul a:hover{color:var(--accent2)}
+.foot-bot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.foot-bot p{font-size:.75rem;color:rgba(255,255,255,.28)}
+.foot-bot span{color:var(--accent2)}
+
+/* ── MODAL ── */
+.modal-wrap{
+  position:fixed;inset:0;z-index:9999;
+  background:rgba(0,0,0,.6);backdrop-filter:blur(5px);
+  display:flex;align-items:center;justify-content:center;padding:16px;
+  opacity:0;pointer-events:none;transition:opacity .3s;
+}
+.modal-wrap.open{opacity:1;pointer-events:all}
+.modal{
+  background:#fff;border-radius:14px;max-width:660px;width:100%;
+  max-height:90vh;overflow-y:auto;
+  transform:translateY(20px);transition:transform .3s;
+}
+.modal-wrap.open .modal{transform:translateY(0)}
+.modal-head{position:relative;height:250px;overflow:hidden;border-radius:14px 14px 0 0}
+.modal-head img{width:100%;height:100%;object-fit:cover}
+.modal-x{
+  position:absolute;top:12px;right:12px;
+  background:rgba(0,0,0,.45);color:#fff;border:none;
+  width:34px;height:34px;border-radius:50%;font-size:1rem;
+  cursor:pointer;display:flex;align-items:center;justify-content:center;
+  transition:background .2s;
+}
+.modal-x:hover{background:rgba(0,0,0,.75)}
+.modal-body{padding:26px 28px 28px}
+.modal-body h3{font-family:'Montserrat',sans-serif;font-size:1.4rem;font-weight:900;color:var(--dark);margin-bottom:8px}
+.modal-body .desc{font-size:.88rem;color:var(--text2);line-height:1.7;margin-bottom:20px}
+.modal-specs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:22px}
+.ms{background:var(--bg);border-radius:8px;padding:12px 14px}
+.ms strong{display:block;font-size:.67rem;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:var(--text2);margin-bottom:3px}
+.ms span{font-weight:700;color:var(--dark);font-size:.88rem}
+.modal-btns{display:flex;gap:10px}
+
+/* ── FLOATS ── */
+.floats{position:fixed;right:20px;bottom:24px;display:flex;flex-direction:column;gap:10px;z-index:888}
+.fl{
+  width:52px;height:52px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 18px rgba(0,0,0,.22);text-decoration:none;
+  transition:transform .2s,box-shadow .2s;
+}
+.fl:hover{transform:scale(1.1);box-shadow:0 7px 24px rgba(0,0,0,.28)}
+.fl.wa{background:#25D366}
+.fl.tg{background:#0088cc}
+.fl svg{width:25px;height:25px;fill:#fff}
+#top-btn{
+  position:fixed;left:20px;bottom:24px;z-index:888;
+  width:42px;height:42px;border-radius:50%;
+  background:var(--accent);color:#fff;border:none;
+  font-size:1rem;cursor:pointer;
+  box-shadow:0 4px 16px rgba(224,120,32,.35);
+  opacity:0;pointer-events:none;transition:opacity .3s;
+  display:flex;align-items:center;justify-content:center;
+}
+#top-btn.show{opacity:1;pointer-events:all}
+
+/* ── REVEAL ── */
+.rv{opacity:0;transform:translateY(32px);transition:opacity .65s,transform .65s}
+.rv.on{opacity:1;transform:translateY(0)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  .about-wrap,.contact-wrap{grid-template-columns:1fr}
+  .about-imgs{height:320px}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);grid-template-rows:auto}
+  .gallery-item.big{grid-column:span 1;grid-row:span 1}
+  .foot-top{grid-template-columns:1fr 1fr}
+}
+@media(max-width:680px){
+  .topbar{display:none}
+  header{padding:0 4%}
+  nav ul{display:none}
+  .section{padding:64px 4%}
+  .fg-2{grid-template-columns:1fr}
+  .modal-specs{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);grid-template-rows:auto}
+  .foot-top{grid-template-columns:1fr}
+  .about-small-img{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="tb-contacts">
+    <a href="tel:+998888430909">
+      <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.01L6.6 10.8z"/></svg>
+      +998 88 843 09 09
+    </a>
+    <a href="tel:+998200100902">
+      <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.01L6.6 10.8z"/></svg>
+      +998 20 010 09 02
+    </a>
+    <a href="mailto:Firalis_Export@mail.ru">
+      <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+      Firalis_Export@mail.ru
+    </a>
+  </div>
+  <div class="tb-langs">
+    <button class="tb-lang on">RU</button>
+    <button class="tb-lang">EN</button>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <a href="#" class="h-logo">
+    <svg width="198" height="44" viewBox="0 0 198 44" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="22" cy="22" r="20" fill="none" stroke="#e07820" stroke-width="2"/>
+      <circle cx="22" cy="22" r="14" fill="#1a0e05"/>
+      <line x1="15" y1="33" x2="15" y2="16" stroke="#e07820" stroke-width="1.5" stroke-linecap="round"/>
+      <ellipse cx="15" cy="13" rx="2.6" ry="4.8" fill="#e07820" transform="rotate(-8 15 13)"/>
+      <ellipse cx="11.5" cy="21" rx="2.3" ry="3.8" fill="#e07820" transform="rotate(-28 11.5 21)"/>
+      <ellipse cx="18.5" cy="22" rx="2.3" ry="3.8" fill="#e07820" transform="rotate(24 18.5 22)"/>
+      <line x1="22" y1="35" x2="22" y2="9" stroke="#f59a3e" stroke-width="1.8" stroke-linecap="round"/>
+      <ellipse cx="22" cy="6" rx="3.2" ry="5.2" fill="#f59a3e"/>
+      <ellipse cx="18" cy="15" rx="2.5" ry="4.2" fill="#f59a3e" transform="rotate(-24 18 15)"/>
+      <ellipse cx="26" cy="16" rx="2.5" ry="4.2" fill="#f59a3e" transform="rotate(24 26 16)"/>
+      <ellipse cx="18.5" cy="23" rx="2.1" ry="3.5" fill="#f59a3e" transform="rotate(-18 18.5 23)"/>
+      <ellipse cx="25.5" cy="24" rx="2.1" ry="3.5" fill="#f59a3e" transform="rotate(18 25.5 24)"/>
+      <line x1="29" y1="33" x2="29" y2="16" stroke="#e07820" stroke-width="1.5" stroke-linecap="round"/>
+      <ellipse cx="29" cy="13" rx="2.6" ry="4.8" fill="#e07820" transform="rotate(8 29 13)"/>
+      <ellipse cx="32.5" cy="21" rx="2.3" ry="3.8" fill="#e07820" transform="rotate(28 32.5 21)"/>
+      <ellipse cx="25.5" cy="22" rx="2.3" ry="3.8" fill="#e07820" transform="rotate(-24 25.5 22)"/>
+      <path d="M 8 33 Q 22 41 36 33" stroke="#c96a10" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+      <text x="48" y="19" font-family="Montserrat,sans-serif" font-weight="900" font-size="15" fill="#1a1a1a" letter-spacing="2">FIRALIS</text>
+      <text x="49" y="34" font-family="Montserrat,sans-serif" font-weight="700" font-size="10" fill="#e07820" letter-spacing="4.5">EXPORT</text>
+    </svg>
+  </a>
+
+  <nav>
+    <ul>
+      <li><a href="#">Главная</a></li>
+      <li>
+        <a href="#catalog">Продукция <svg class="arr" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></a>
+        <div class="dropdown">
+          <a href="#catalog">Арахис (Peanut)</a>
+          <a href="#catalog">Курага (Dried Apricots)</a>
+          <a href="#catalog">Изюм (Raisins)</a>
+          <a href="#catalog">Грецкий орех (Walnut)</a>
+          <a href="#catalog">Миндаль (Almond)</a>
+          <a href="#catalog">Чернослив (Prunes)</a>
+          <a href="#catalog">Фасоль (Beans)</a>
+          <a href="#catalog">Сухофрукты ассорти</a>
+        </div>
+      </li>
+      <li><a href="#about">О компании</a></li>
+      <li><a href="#gallery">Галерея</a></li>
+      <li><a href="#contact">Контакты</a></li>
+    </ul>
+  </nav>
+
+  <a href="#contact" class="h-btn">Оставить заявку</a>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-slides">
+    <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1641291361624-38b69b86b1cf?w=1800&q=85')"></div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1635843116413-fdfb9bc9a489?w=1800&q=85')"></div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1598136456513-987659d8fabc?w=1800&q=85')"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-inner">
+    <div class="hero-label">Узбекистан · С 1990 года</div>
+    <h1>Сухофрукты из <em>Узбекистана</em> оптом</h1>
+    <div class="hero-claims">
+      <div class="claim">От производителя</div>
+      <div class="claim">Экологически чистый</div>
+      <div class="claim">Без ГМО</div>
+    </div>
+    <div class="hero-btns">
+      <a href="#catalog" class="btn btn-fill">Смотреть каталог</a>
+      <a href="https://wa.me/998200100902?text=Здравствуйте!" class="btn btn-line">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+  </div>
+  <div class="hero-dots">
+    <div class="dot active" onclick="goSlide(0)"></div>
+    <div class="dot" onclick="goSlide(1)"></div>
+    <div class="dot" onclick="goSlide(2)"></div>
+  </div>
+</div>
+
+<!-- CATALOG -->
+<div class="section rv" id="catalog">
+  <div class="sec-top">
+    <span class="sec-tag">Продукция</span>
+    <h2 class="sec-h">Наш <span>каталог</span></h2>
+    <p class="sec-p">Нажмите на продукт — узнайте подробности о сорте, упаковке и условиях поставки</p>
+  </div>
+  <div class="cat-grid">
+
+    <div class="cat-card" onclick="showModal('peanut')">
+      <div class="cat-card-img">
+        <img src="https://images.unsplash.com/photo-1616543206920-645d23587ebe?w=600&q=80" alt="Арахис">
+        <div class="cat-tag">Хит</div>
+      </div>
+      <div class="cat-card-body">
+        <div class="cat-name">Арахис</div>
+        <div class="cat-sub">Peanut kernels</div>
+        <div class="cat-specs">
+          <div class="spec-row"><span class="spec-k">Сорт</span><span class="spec-v">Ядра 5+, 6+, Сечка</span></div>
+          <div class="spec-row"><span class="spec-k">Тип сушки</span><span class="spec-v">Натуральная</span></div>
+          <div class="spec-row"><span class="spec-k">Упаковка</span><span class="spec-v">Мешки 25/50 кг</span></div>
+        </div>
+        <div class="cat-foot">
+          <span class="cat-price">от $1 800/тонна</span>
+          <a href="#contact" class="spec-link" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm4 18H6V4h7v5h5v11z"/></svg>
+            Запросить
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="cat-card" onclick="showModal('apricot')">
+      <div class="cat-card-img">
+        <img src="https://images.unsplash.com/photo-1635843116413-fdfb9bc9a489?w=600&q=80" alt="Курага">
+        <div class="cat-tag">Органик</div>
+      </div>
+      <div class="cat-card-body">
+        <div class="cat-name">Курага</div>
+        <div class="cat-sub">Dried apricots</div>
+        <div class="cat-specs">
+          <div class="spec-row"><span class="spec-k">Сорт</span><span class="spec-v">Лира, Баргак, Лодка</span></div>
+          <div class="spec-row"><span class="spec-k">Тип сушки</span><span class="spec-v">Солнечная, без SO₂</span></div>
+          <div class="spec-row"><span class="spec-k">Упаковка</span><span class="spec-v">Ящики 10–12.5 кг</span></div>
+        </div>
+        <div class="cat-foot">
+          <span class="cat-price">от $2 200/тонна</span>
+          <a href="#contact" class="spec-link" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm4 18H6V4h7v5h5v11z"/></svg>Запросить</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="cat-card" onclick="showModal('raisin')">
+      <div class="cat-card-img">
+        <img src="https://images.unsplash.com/photo-1642102903918-b97c37955bbf?w=600&q=80" alt="Изюм">
+      </div>
+      <div class="cat-card-body">
+        <div class="cat-name">Изюм</div>
+        <div class="cat-sub">Raisins (Soaki / Golden)</div>
+        <div class="cat-specs">
+          <div class="spec-row"><span class="spec-k">Сорт</span><span class="spec-v">Соаки 20–60, Гибрид</span></div>
+          <div class="spec-row"><span class="spec-k">Тип сушки</span><span class="spec-v">Натуральная</span></div>
+          <div class="spec-row"><span class="spec-k">Упаковка</span><span class="spec-v">Ящики 10–12.5 кг</span></div>
+        </div>
+        <div class="cat-foot">
+          <span class="cat-price">от $1 800/тонна</span>
+          <a href="#contact" class="spec-link" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm4 18H6V4h7v5h5v11z"/></svg>Запросить</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="cat-card" onclick="showModal('walnut')">
+      <div class="cat-card-img">
+        <img src="https://images.unsplash.com/photo-1524593000379-d4729b2c4f99?w=600&q=80" alt="Грецкий орех">
+      </div>
+      <div class="cat-card-body">
+        <div class="cat-name">Грецкий орех</div>
+        <div class="cat-sub">Walnut kernels «Butterfly»</div>
+        <div class="cat-specs">
+          <div class="spec-row"><span class="spec-k">Сорт</span><span class="spec-v">Белые / Тёмные ядра</span></div>
+          <div class="spec-row"><span class="spec-k">Тип сушки</span><span class="spec-v">Натуральная</span></div>
+          <div class="spec-row"><span class="spec-k">Упаковка</span><span class="spec-v">Вакуум 10 кг</span></div>
+        </div>
+        <div class="cat-foot">
+          <span class="cat-price">от $3 500/тонна</span>
+          <a href="#contact" class="spec-link" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm4 18H6V4h7v5h5v11z"/></svg>Запросить</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="cat-card" onclick="showModal('almond')">
+      <div class="cat-card-img">
+        <img src="https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&q=80" alt="Миндаль">
+        <div class="cat-tag">Premium</div>
+      </div>
+      <div class="cat-card-body">
+        <div class="cat-name">Миндаль</div>
+        <div class="cat-sub">Almond kernels</div>
+        <div class="cat-specs">
+          <div class="spec-row"><span class="spec-k">Сорт</span><span class="spec-v">Прекрасный, Малика</span></div>
+          <div class="spec-row"><span class="spec-k">Тип сушки</span><span class="spec-v">Натуральная</span></div>
+          <div class="spec-row"><span class="spec-k">Упаковка</span><span class="spec-v">Картон 10–25 кг</span></div>
+        </div>
+        <div class="cat-foot">
+          <span class="cat-price">от $4 500/тонна</span>
+          <a href="#contact" class="spec-link" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm4 18H6V4h7v5h5v11z"/></svg>Запросить</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="cat-card" onclick="showModal('prune')">
+      <div class="cat-card-img">
+        <img src="prune.jpg.jpg" alt="Чернослив">
+      </div>
+      <div class="cat-card-body">
+        <div class="cat-name">Чернослив</div>
+        <div class="cat-sub">Prunes (Vengerka / Kesma)</div>
+        <div class="cat-specs">
+          <div class="spec-row"><span class="spec-k">Сорт</span><span class="spec-v">Высший, первый</span></div>
+          <div class="spec-row"><span class="spec-k">Тип сушки</span><span class="spec-v">Натуральная</span></div>
+          <div class="spec-row"><span class="spec-k">Упаковка</span><span class="spec-v">Ящики 10 кг</span></div>
+        </div>
+        <div class="cat-foot">
+          <span class="cat-price">от $1 600/тонна</span>
+          <a href="#contact" class="spec-link" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm4 18H6V4h7v5h5v11z"/></svg>Запросить</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="cat-card" onclick="showModal('bean')">
+      <div class="cat-card-img">
+        <img src="https://images.unsplash.com/photo-1564894809611-1742fc40ed80?w=600&q=80" alt="Фасоль">
+      </div>
+      <div class="cat-card-body">
+        <div class="cat-name">Фасоль</div>
+        <div class="cat-sub">Beans (Chipori / Red / Lobia)</div>
+        <div class="cat-specs">
+          <div class="spec-row"><span class="spec-k">Сорт</span><span class="spec-v">4 вида</span></div>
+          <div class="spec-row"><span class="spec-k">Влажность</span><span class="spec-v">до 14%</span></div>
+          <div class="spec-row"><span class="spec-k">Упаковка</span><span class="spec-v">Мешки 50 кг</span></div>
+        </div>
+        <div class="cat-foot">
+          <span class="cat-price">По запросу</span>
+          <a href="#contact" class="spec-link" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm4 18H6V4h7v5h5v11z"/></svg>Запросить</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="cat-card" onclick="showModal('mix')">
+      <div class="cat-card-img">
+        <img src="https://images.unsplash.com/photo-1641291361624-38b69b86b1cf?w=600&q=80" alt="Ассорти">
+        <div class="cat-tag">Популярно</div>
+      </div>
+      <div class="cat-card-body">
+        <div class="cat-name">Сухофрукты ассорти</div>
+        <div class="cat-sub">Dried fruits mix</div>
+        <div class="cat-specs">
+          <div class="spec-row"><span class="spec-k">Состав</span><span class="spec-v">По запросу</span></div>
+          <div class="spec-row"><span class="spec-k">Тип сушки</span><span class="spec-v">Натуральная</span></div>
+          <div class="spec-row"><span class="spec-k">Упаковка</span><span class="spec-v">Ящики 10 кг</span></div>
+        </div>
+        <div class="cat-foot">
+          <span class="cat-price">По запросу</span>
+          <a href="#contact" class="spec-link" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm4 18H6V4h7v5h5v11z"/></svg>Запросить</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- DELIVERY -->
+<div class="section section-bg rv">
+  <div class="sec-top">
+    <span class="sec-tag">Поставки</span>
+    <h2 class="sec-h">Условия <span>поставки</span></h2>
+  </div>
+  <div class="del-grid">
+    <div class="del-item"><div class="del-icon">🌾</div><h3>Урожай текущего сезона</h3><p>Поставляем только свежую продукцию текущего урожая. Никаких прошлогодних остатков на складе.</p></div>
+    <div class="del-item"><div class="del-icon">⏱️</div><h3>Срок поставки от 45 дней</h3><p>Отгрузка осуществляется в течение 45 рабочих дней после поступления 100% оплаты на наш счёт.</p></div>
+    <div class="del-item"><div class="del-icon">⚖️</div><h3>Объём поставки от 5 тонн</h3><p>Минимальный заказ — 5 тонн нетто. При смешанных заказах от 1 т на каждую позицию.</p></div>
+    <div class="del-item"><div class="del-icon">🚛</div><h3>Авто, ж/д и авиа</h3><p>Доставляем тентованной фурой, 20/40-футовым контейнером или авиатранспортом по вашему выбору.</p></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div class="section rv" id="about">
+  <div class="about-wrap">
+    <div class="about-imgs">
+      <div class="about-year-badge">С 1990 года</div>
+      <div class="about-main-img">
+        <img src="https://images.unsplash.com/photo-1598136456513-987659d8fabc?w=800&q=80" alt="Производство"/>
+      </div>
+      <div class="about-small-img">
+        <img src="https://images.unsplash.com/photo-1702892989841-532ad9a93b16?w=400&q=80" alt="Арахис"/>
+      </div>
+    </div>
+    <div class="about-text">
+      <span class="sec-tag">О компании</span>
+      <h2 class="sec-h" style="text-align:left;margin-bottom:16px">Firalis Export —<br><span>прямой поставщик</span><br>из Узбекистана</h2>
+      <p>ООО «Firalis Export» основана в 1990 году в Сурхандарьинской области — самом южном и солнечном регионе Узбекистана. Основное направление — экспорт высококачественных сухофруктов и орехов, выращенных в собственных и партнёрских хозяйствах Республики Узбекистан.</p>
+      <p>Компания в течение многих лет тесно сотрудничает по поставке сельхозпродукции в страны СНГ. Мы поставляем натуральную продукцию без консервантов, ГМО и химических добавок.</p>
+      <ul class="check-list">
+        <li>Прямые поставки без посредников</li>
+        <li>Сертификаты на каждую партию товара</li>
+        <li>Гибкие условия: CPT, CIF, FCA</li>
+        <li>70+ видов продукции из Узбекистана</li>
+        <li>Отгрузка авто, ж/д и авиатранспортом</li>
+      </ul>
+      <div class="about-nums">
+        <div class="a-n"><strong>30+</strong><span>Лет опыта</span></div>
+        <div class="a-n"><strong>70+</strong><span>Видов продуктов</span></div>
+        <div class="a-n"><strong>4</strong><span>Страны экспорта</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ADVANTAGES -->
+<div class="section section-bg rv">
+  <div class="sec-top">
+    <span class="sec-tag">Преимущества</span>
+    <h2 class="sec-h">Наши <span>преимущества</span></h2>
+  </div>
+  <div class="adv-grid">
+    <div class="adv-item"><span class="adv-num">01</span><h3>Оригинальное происхождение сырья</h3><p>Собственные и партнёрские фермы в Сурхандарьинской области — лучший регион Узбекистана для сухофруктов.</p></div>
+    <div class="adv-item"><span class="adv-num">02</span><h3>Прямые поставки без посредников</h3><p>Работаем напрямую с покупателем. Никаких лишних наценок — только честные цены производителя.</p></div>
+    <div class="adv-item"><span class="adv-num">03</span><h3>Комплексная поддержка заказчика</h3><p>Помогаем с документами, таможенным оформлением и выбором оптимальных условий доставки.</p></div>
+    <div class="adv-item"><span class="adv-num">04</span><h3>Конкурентные цены</h3><p>Гибкая ценовая политика. Специальные условия при регулярных заказах и долгосрочном сотрудничестве.</p></div>
+    <div class="adv-item"><span class="adv-num">05</span><h3>Тщательный контроль качества</h3><p>Каждая партия проходит проверку. Фитосанитарный сертификат и сертификат происхождения обязательны.</p></div>
+    <div class="adv-item"><span class="adv-num">06</span><h3>Без ГМО и консервантов</h3><p>Вся продукция натуральная — без ГМО, искусственных консервантов и химических добавок.</p></div>
+  </div>
+</div>
+
+<!-- CERTS -->
+<div class="section certs-section rv">
+  <div class="sec-top">
+    <span class="sec-tag" style="color:var(--accent2)">Документы</span>
+    <h2 class="sec-h">Наши <span>сертификаты</span></h2>
+    <p class="sec-p">На каждую партию предоставляем полный пакет сопроводительных документов</p>
+  </div>
+  <div class="cert-grid">
+    <div class="cert-item"><span class="ci">🌿</span><h3>Фитосанитарный сертификат</h3><p>Соответствие фитосанитарным нормам страны-импортёра</p></div>
+    <div class="cert-item"><span class="ci">📄</span><h3>Сертификат происхождения</h3><p>Подтверждение узбекского производства — СТ-1, EUR.1</p></div>
+    <div class="cert-item"><span class="ci">🔬</span><h3>Сан-эпид заключение</h3><p>Санитарно-эпидемиологическое заключение на продукцию</p></div>
+    <div class="cert-item"><span class="ci">🚛</span><h3>ГТД</h3><p>Грузовая таможенная декларация — оформляем самостоятельно</p></div>
+    <div class="cert-item"><span class="ci">📑</span><h3>Контракт и Инвойс</h3><p>Полный пакет финансовых и юридических документов</p></div>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<div class="section section-bg rv" id="gallery">
+  <div class="sec-top">
+    <span class="sec-tag">Галерея</span>
+    <h2 class="sec-h">Наша <span>продукция</span></h2>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item big">
+      <img src="https://images.unsplash.com/photo-1759167633294-a8a8a70078b6?w=800&q=80" alt="Рынок"/>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1616543206920-645d23587ebe?w=500&q=80" alt="Арахис"/>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1635843116413-fdfb9bc9a489?w=500&q=80" alt="Курага"/>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1524593000379-d4729b2c4f99?w=500&q=80" alt="Орех"/>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1642102903918-b97c37955bbf?w=500&q=80" alt="Изюм"/>
+    </div>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="cta-band rv">
+  <h2>Готовы к сотрудничеству?</h2>
+  <p>Оставьте заявку — наш менеджер свяжется с вами и подберёт оптимальные условия поставки.</p>
+  <div class="cta-btns">
+    <a href="https://wa.me/998200100902?text=Здравствуйте!" class="btn btn-white">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp
+    </a>
+    <a href="https://t.me/FIRALIS_EXPORTT" class="btn btn-ghost">Telegram</a>
+    <a href="#contact" class="btn btn-ghost">Оставить заявку</a>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<div class="section rv" id="contact">
+  <span class="sec-tag">Контакты</span>
+  <h2 class="sec-h" style="margin-bottom:40px">Свяжитесь <span>с нами</span></h2>
+  <div class="contact-wrap">
+    <div>
+      <div class="c-list">
+        <div class="c-row"><div class="c-ico">📞</div><div><strong>Телефон</strong><a href="tel:+998888430909">+998 88 843 09 09</a></div></div>
+        <div class="c-row"><div class="c-ico">📱</div><div><strong>WhatsApp</strong><a href="https://wa.me/998200100902">+998 20 010 09 02</a></div></div>
+        <div class="c-row"><div class="c-ico">✈️</div><div><strong>Telegram</strong><a href="https://t.me/FIRALIS_EXPORTT">@FIRALIS_EXPORTT</a></div></div>
+        <div class="c-row"><div class="c-ico">📧</div><div><strong>Email</strong><a href="mailto:Firalis_Export@mail.ru">Firalis_Export@mail.ru</a></div></div>
+        <div class="c-row"><div class="c-ico">📍</div><div><strong>Адрес</strong><span>Сурхандарьинская область, Узбекистан</span></div></div>
+        <div class="c-row"><div class="c-ico">🕐</div><div><strong>Режим работы</strong><span>Пн–Пт: 9:00–18:00</span></div></div>
+      </div>
+      <div class="soc-btns">
+        <a href="https://wa.me/998200100902" class="soc-btn soc-wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+        <a href="https://t.me/FIRALIS_EXPORTT" class="soc-btn soc-tg"><svg viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>Telegram</a>
+      </div>
+    </div>
+    <div class="c-form">
+      <h3>Оставьте заявку — наш менеджер свяжется с вами</h3>
+      <div class="fg-2">
+        <div class="fg"><label>Имя</label><input type="text" placeholder="Ваше имя"/></div>
+        <div class="fg"><label>Компания</label><input type="text" placeholder="ООО Компания"/></div>
+      </div>
+      <div class="fg-2">
+        <div class="fg"><label>Телефон</label><input type="tel" placeholder="+7 (___) ___-__-__"/></div>
+        <div class="fg"><label>Email</label><input type="email" placeholder="email@mail.com"/></div>
+      </div>
+      <div class="fg">
+        <label>Продукт</label>
+        <select>
+          <option value="">— Выберите продукт —</option>
+          <option>Арахис (Peanut)</option>
+          <option>Курага (Dried Apricots)</option>
+          <option>Изюм (Raisins)</option>
+          <option>Грецкий орех (Walnut)</option>
+          <option>Миндаль (Almond)</option>
+          <option>Чернослив (Prunes)</option>
+          <option>Фасоль (Beans)</option>
+          <option>Несколько продуктов</option>
+        </select>
+      </div>
+      <div class="fg">
+        <label>Объём поставки</label>
+        <select>
+          <option>от 5 до 10 тонн</option>
+          <option>от 10 до 20 тонн</option>
+          <option>от 20 до 50 тонн</option>
+          <option>от 50 до 100 тонн</option>
+          <option>свыше 100 тонн</option>
+        </select>
+      </div>
+      <div class="fg"><label>Комментарий</label><textarea placeholder="Уточните требования по сорту, упаковке, срокам..."></textarea></div>
+      <button class="f-sub" onclick="alert('Спасибо! Наш менеджер свяжется с вами в ближайшее время.')">Отправить заявку</button>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-top">
+    <div>
+      <svg class="foot-logo" width="190" height="42" viewBox="0 0 198 44" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="22" cy="22" r="20" fill="none" stroke="#e07820" stroke-width="2"/>
+        <circle cx="22" cy="22" r="14" fill="rgba(255,255,255,.05)"/>
+        <line x1="15" y1="33" x2="15" y2="16" stroke="#e07820" stroke-width="1.5" stroke-linecap="round"/>
+        <ellipse cx="15" cy="13" rx="2.6" ry="4.8" fill="#e07820" transform="rotate(-8 15 13)"/>
+        <ellipse cx="11.5" cy="21" rx="2.3" ry="3.8" fill="#e07820" transform="rotate(-28 11.5 21)"/>
+        <ellipse cx="18.5" cy="22" rx="2.3" ry="3.8" fill="#e07820" transform="rotate(24 18.5 22)"/>
+        <line x1="22" y1="35" x2="22" y2="9" stroke="#f59a3e" stroke-width="1.8" stroke-linecap="round"/>
+        <ellipse cx="22" cy="6" rx="3.2" ry="5.2" fill="#f59a3e"/>
+        <ellipse cx="18" cy="15" rx="2.5" ry="4.2" fill="#f59a3e" transform="rotate(-24 18 15)"/>
+        <ellipse cx="26" cy="16" rx="2.5" ry="4.2" fill="#f59a3e" transform="rotate(24 26 16)"/>
+        <line x1="29" y1="33" x2="29" y2="16" stroke="#e07820" stroke-width="1.5" stroke-linecap="round"/>
+        <ellipse cx="29" cy="13" rx="2.6" ry="4.8" fill="#e07820" transform="rotate(8 29 13)"/>
+        <ellipse cx="32.5" cy="21" rx="2.3" ry="3.8" fill="#e07820" transform="rotate(28 32.5 21)"/>
+        <ellipse cx="25.5" cy="22" rx="2.3" ry="3.8" fill="#e07820" transform="rotate(-24 25.5 22)"/>
+        <path d="M 8 33 Q 22 41 36 33" stroke="#c96a10" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        <text x="48" y="19" font-family="Montserrat,sans-serif" font-weight="900" font-size="15" fill="#fff" letter-spacing="2">FIRALIS</text>
+        <text x="49" y="34" font-family="Montserrat,sans-serif" font-weight="700" font-size="10" fill="#e07820" letter-spacing="4.5">EXPORT</text>
+      </svg>
+      <p class="foot-desc">Прямые поставки сухофруктов и орехов из Узбекистана с 1990 года. Сертификаты на каждую партию.</p>
+      <div class="foot-soc">
+        <a href="https://wa.me/998200100902" class="fs"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+        <a href="https://t.me/FIRALIS_EXPORTT" class="fs"><svg viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+      </div>
+    </div>
+    <div class="foot-col">
+      <h4>Продукция</h4>
+      <ul>
+        <li><a href="#catalog">Арахис</a></li>
+        <li><a href="#catalog">Курага</a></li>
+        <li><a href="#catalog">Изюм</a></li>
+        <li><a href="#catalog">Грецкий орех</a></li>
+        <li><a href="#catalog">Миндаль</a></li>
+        <li><a href="#catalog">Чернослив</a></li>
+        <li><a href="#catalog">Фасоль</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Компания</h4>
+      <ul>
+        <li><a href="#about">О компании</a></li>
+        <li><a href="#catalog">Каталог</a></li>
+        <li><a href="#gallery">Галерея</a></li>
+        <li><a href="#contact">Контакты</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Контакты</h4>
+      <ul>
+        <li><a href="tel:+998888430909">+998 88 843 09 09</a></li>
+        <li><a href="https://wa.me/998200100902">+998 20 010 09 02</a></li>
+        <li><a href="https://t.me/FIRALIS_EXPORTT">@FIRALIS_EXPORTT</a></li>
+        <li><a href="mailto:Firalis_Export@mail.ru">Firalis_Export@mail.ru</a></li>
+        <li><a href="#">Сурхандарьинская обл.</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bot">
+    <p>© 2026 <span>ООО «Firalis Export»</span> · Сурхандарьинская область, Узбекистан · ИНН 30786116</p>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-wrap" id="modal" onclick="if(event.target===this)closeModal()">
+  <div class="modal">
+    <div class="modal-head">
+      <img id="m-img" src="" alt=""/>
+      <button class="modal-x" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <h3 id="m-name"></h3>
+      <p class="desc" id="m-desc"></p>
+      <div class="modal-specs" id="m-specs"></div>
+      <div class="modal-btns">
+        <a href="https://wa.me/998200100902?text=Здравствуйте! Хочу заказать." class="btn btn-fill">Заказать в WhatsApp</a>
+        <button class="btn" style="background:#f5f2ef;color:#333;border-color:#e8e2d9" onclick="closeModal()">Закрыть</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FLOATS -->
+<div class="floats">
+  <a href="https://t.me/FIRALIS_EXPORTT" class="fl tg"><svg viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+  <a href="https://wa.me/998200100902?text=Здравствуйте!" class="fl wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+</div>
+<button id="top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+// Products
+const PD={
+  peanut:{name:'Арахис / Peanut',img:'https://images.unsplash.com/photo-1616543206920-645d23587ebe?w=800&q=80',desc:'Сырые очищенные ядра арахиса узбекского производства. Идеальны для кондитерского производства, изготовления халвы, масла и снэков. Поставляем калибры 5+, 6+ и сечку.',specs:[['Калибр','5+, 6+ | Сечка'],['Влажность','до 9%'],['Упаковка','Мешки 25 / 50 кг'],['Мин. заказ','5 тонн'],['Доставка','45 раб. дней'],['Цена','от $1 800/тонна']]},
+  apricot:{name:'Курага / Dried Apricots',img:'https://images.unsplash.com/photo-1635843116413-fdfb9bc9a489?w=800&q=80',desc:'Натуральная курага без SO₂, солнечной сушки. Узбекская курага — лучшая в мире по вкусовым качествам. Сорта Лира, Баргак, Лодка. Без консервантов.',specs:[['Сорт','Лира, Баргак, Лодка'],['Сушка','Солнечная, натуральная'],['Упаковка','Ящики 10–12.5 кг'],['Мин. заказ','5 тонн'],['Доставка','45 раб. дней'],['Цена','от $2 200/тонна']]},
+  raisin:{name:'Изюм / Raisins',img:'https://images.unsplash.com/photo-1642102903918-b97c37955bbf?w=800&q=80',desc:'Изюм чёрный (Соаки 20–60), жёлтый (Голден, Калифар) и коричневый. Производится в Сурхандарьинской области Узбекистана — главном виноградном регионе.',specs:[['Сорт','Соаки 20/30/40/50/60'],['Влажность','до 18%'],['Упаковка','Ящики 10–12.5 кг'],['Мин. заказ','5 тонн'],['Доставка','45 раб. дней'],['Цена','от $1 800/тонна']]},
+  walnut:{name:'Грецкий орех / Walnut',img:'https://images.unsplash.com/photo-1524593000379-d4729b2c4f99?w=800&q=80',desc:'Ядра грецкого ореха «Бабочка» белые и тёмные. Узбекистан — один из крупнейших производителей грецкого ореха Центральной Азии.',specs:[['Сорт','Бабочка белая / тёмная'],['Влажность','до 8%'],['Упаковка','Вакуум 10 кг'],['Мин. заказ','5 тонн'],['Доставка','45 раб. дней'],['Цена','от $3 500/тонна']]},
+  almond:{name:'Миндаль / Almond',img:'https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=800&q=80',desc:'Ядра миндаля высшего сорта узбекского производства. Сорта: Прекрасный, Тянь-шанский, Малика. Подходит для кондитерской промышленности.',specs:[['Сорт','Прекрасный, Малика'],['Влажность','до 7%'],['Упаковка','Картон 10–25 кг'],['Мин. заказ','5 тонн'],['Доставка','45 раб. дней'],['Цена','от $4 500/тонна']]},
+  prune:{name:'Чернослив / Prunes',img:'prune.jpg.jpg',desc:'Чернослив сортов Венгерка, Кесма и Балончик. Натуральная сушка без химической обработки. Богат железом, калием и антиоксидантами.',specs:[['Сорт','Венгерка, Кесма, Балончик'],['Влажность','до 35%'],['Упаковка','Ящики 10 кг'],['Мин. заказ','5 тонн'],['Доставка','45 раб. дней'],['Цена','от $1 600/тонна']]},
+  bean:{name:'Фасоль / Beans',img:'https://images.unsplash.com/photo-1564894809611-1742fc40ed80?w=800&q=80',desc:'Узбекская фасоль четырёх видов: Чипори, Красная, Лобия и Маш. Выращивается без ГМО. Высокое содержание белка и клетчатки.',specs:[['Виды','Чипори, Красная, Лобия, Маш'],['Влажность','до 14%'],['Упаковка','Мешки 50 кг'],['Мин. заказ','5 тонн'],['Доставка','45 раб. дней'],['Цена','По запросу']]},
+  mix:{name:'Сухофрукты ассорти',img:'https://images.unsplash.com/photo-1641291361624-38b69b86b1cf?w=800&q=80',desc:'Ассорти из узбекских сухофруктов: яблоки, персик, абрикос, слива, хурма, лимон. Состав подбирается индивидуально под запрос клиента.',specs:[['Состав','По запросу'],['Сушка','Натуральная'],['Упаковка','Ящики 10 кг'],['Мин. заказ','5 тонн'],['Доставка','45 раб. дней'],['Цена','По запросу']]},
+};
+
+function showModal(id){
+  const p=PD[id];if(!p)return;
+  document.getElementById('m-img').src=p.img;
+  document.getElementById('m-name').textContent=p.name;
+  document.getElementById('m-desc').textContent=p.desc;
+  document.getElementById('m-specs').innerHTML=p.specs.map(s=>`<div class="ms"><strong>${s[0]}</strong><span>${s[1]}</span></div>`).join('');
+  document.getElementById('modal').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeModal(){
+  document.getElementById('modal').classList.remove('open');
+  document.body.style.overflow='';
+}
+
+// Hero slider
+let cur=0;const slides=document.querySelectorAll('.hero-slide'),dots=document.querySelectorAll('.dot');
+function goSlide(n){
+  slides[cur].classList.remove('active');dots[cur].classList.remove('active');
+  cur=n;slides[cur].classList.add('active');dots[cur].classList.add('active');
+}
+setInterval(()=>goSlide((cur+1)%slides.length),5000);
+
+// Scroll reveal
+const ro=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')})},{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>ro.observe(el));
+
+// Scroll top btn
+window.addEventListener('scroll',()=>{
+  document.getElementById('top-btn').classList.toggle('show',window.scrollY>500);
+});
+</script>
+</body>
+</html>
