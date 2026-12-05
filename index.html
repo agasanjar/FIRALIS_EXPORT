@@ -21,30 +21,56 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "FIRALIS EXPORT",
-  "url": "https://agasanjar.github.io/FIRALIS_EXPORT/",
-  "logo": "https://agasanjar.github.io/FIRALIS_EXPORT/logo.png",
-  "email": "firalis_export@mail.ru",
-  "telephone": "+998 88 843 09 09",
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "contactType": "sales",
-    "telephone": "+998 20 010 0902",
-    "email": "firalis_export@mail.ru",
-    "url": "https://wa.me/998200100902",
-    "availableLanguage": ["Russian", "Uzbek", "English"]
-  },
-  "sameAs": [
-    "https://t.me/FiralisExport",
-    "https://www.facebook.com/p/Firalis-Export-61594677691381/",
-    "https://github.com/agasanjar"
-  ],
-  "employee": {
-    "@type": "Person",
-    "name": "Oripov Sanjar A.",
-    "jobTitle": "Director"
-  }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://agasanjar.github.io/FIRALIS_EXPORT/#organization",
+      "name": "FIRALIS EXPORT",
+      "alternateName": ["Firalis Export", "FIRALIS EXPORT LLC", "ООО «FIRALIS EXPORT»", "Firalis Export LLC Uzbekistan"],
+      "description": "Wholesale exporter of dried fruits and nuts from Uzbekistan: dried apricots (kuraga), raisins, prunes, peanuts, walnuts, mixed dried fruits. Оптовый экспортёр сухофруктов и орехов из Узбекистана.",
+      "url": "https://agasanjar.github.io/FIRALIS_EXPORT/",
+      "logo": "https://agasanjar.github.io/FIRALIS_EXPORT/logo.png",
+      "email": "firalis_export@mail.ru",
+      "telephone": "+998 88 843 09 09",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "UZ",
+        "addressRegion": "Surxondaryo viloyati"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "telephone": "+998 20 010 0902",
+        "email": "firalis_export@mail.ru",
+        "url": "https://wa.me/998200100902",
+        "availableLanguage": ["Russian", "Uzbek", "English"]
+      },
+      "sameAs": [
+        "https://t.me/FiralisExport",
+        "https://www.facebook.com/p/Firalis-Export-61594677691381/",
+        "https://github.com/agasanjar",
+        "https://wa.me/998200100902"
+      ],
+      "employee": {
+        "@type": "Person",
+        "@id": "https://agasanjar.github.io/FIRALIS_EXPORT/oripov-sanjar.html#person",
+        "name": "Oripov Sanjar Alisher o'g'li",
+        "alternateName": ["Oripov Sanjar A.", "Орипов Санджар Алишер угли", "Sanjar Oripov"],
+        "jobTitle": "Director",
+        "worksFor": { "@id": "https://agasanjar.github.io/FIRALIS_EXPORT/#organization" },
+        "url": "https://agasanjar.github.io/FIRALIS_EXPORT/oripov-sanjar.html"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://agasanjar.github.io/FIRALIS_EXPORT/#website",
+      "url": "https://agasanjar.github.io/FIRALIS_EXPORT/",
+      "name": "Firalis Export — официальный сайт",
+      "alternateName": "FIRALIS EXPORT",
+      "publisher": { "@id": "https://agasanjar.github.io/FIRALIS_EXPORT/#organization" },
+      "inLanguage": ["ru", "uz", "en"]
+    }
+  ]
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
