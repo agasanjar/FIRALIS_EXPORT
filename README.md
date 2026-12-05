@@ -4,6 +4,14 @@ Direct exporter of dried fruits and nuts from Uzbekistan (Surkhandarya region), 
 
 Website: https://agasanjar.github.io/FIRALIS_EXPORT/
 
+## Official pages
+
+- [Peanuts / арахис](https://agasanjar.github.io/FIRALIS_EXPORT/products/arahis.html)
+- [Dried apricots / курага](https://agasanjar.github.io/FIRALIS_EXPORT/products/kuraga.html)
+- [Raisins / изюм](https://agasanjar.github.io/FIRALIS_EXPORT/products/izyum-korichnevyy.html)
+- [Prunes / чернослив](https://agasanjar.github.io/FIRALIS_EXPORT/products/chernosliv.html)
+- [Oripov Sanjar A. — FIRALIS EXPORT](https://agasanjar.github.io/FIRALIS_EXPORT/oripov-sanjar.html)
+
 ## Products
 
 Peanut (kernels, crushed), dried apricots (kuraga), raisins (Soaki, Golden), walnut kernels, almonds, prunes, beans and mixed dried fruit. Specifications and packaging are provided on request.
