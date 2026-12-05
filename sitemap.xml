@@ -1,27 +1,148 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://agasanjar.github.io/FIRALIS_EXPORT/</loc>
     <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agasanjar.github.io/FIRALIS_EXPORT/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://agasanjar.github.io/FIRALIS_EXPORT/uz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agasanjar.github.io/FIRALIS_EXPORT/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agasanjar.github.io/FIRALIS_EXPORT/"/>
+  </url>
+  <url>
+    <loc>https://agasanjar.github.io/FIRALIS_EXPORT/uz/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agasanjar.github.io/FIRALIS_EXPORT/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://agasanjar.github.io/FIRALIS_EXPORT/uz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agasanjar.github.io/FIRALIS_EXPORT/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agasanjar.github.io/FIRALIS_EXPORT/"/>
+  </url>
+  <url>
+    <loc>https://agasanjar.github.io/FIRALIS_EXPORT/en/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agasanjar.github.io/FIRALIS_EXPORT/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://agasanjar.github.io/FIRALIS_EXPORT/uz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agasanjar.github.io/FIRALIS_EXPORT/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agasanjar.github.io/FIRALIS_EXPORT/"/>
   </url>
   <url>
     <loc>https://agasanjar.github.io/FIRALIS_EXPORT/products/arahis.html</loc>
     <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/arahis.html"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://agasanjar.github.io/FIRALIS_EXPORT/uz/products/yeryongoq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agasanjar.github.io/FIRALIS_EXPORT/en/products/peanuts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/arahis.html"/>
+  </url>
+  <url>
+    <loc>https://agasanjar.github.io/FIRALIS_EXPORT/uz/products/yeryongoq.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/arahis.html"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://agasanjar.github.io/FIRALIS_EXPORT/uz/products/yeryongoq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agasanjar.github.io/FIRALIS_EXPORT/en/products/peanuts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/arahis.html"/>
+  </url>
+  <url>
+    <loc>https://agasanjar.github.io/FIRALIS_EXPORT/en/products/peanuts.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/arahis.html"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://agasanjar.github.io/FIRALIS_EXPORT/uz/products/yeryongoq.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agasanjar.github.io/FIRALIS_EXPORT/en/products/peanuts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/arahis.html"/>
   </url>
   <url>
     <loc>https://agasanjar.github.io/FIRALIS_EXPORT/products/kuraga.html</loc>
     <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/kuraga.html"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://agasanjar.github.io/FIRALIS_EXPORT/uz/products/turshak.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agasanjar.github.io/FIRALIS_EXPORT/en/products/dried-apricots.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/kuraga.html"/>
+  </url>
+  <url>
+    <loc>https://agasanjar.github.io/FIRALIS_EXPORT/uz/products/turshak.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/kuraga.html"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://agasanjar.github.io/FIRALIS_EXPORT/uz/products/turshak.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agasanjar.github.io/FIRALIS_EXPORT/en/products/dried-apricots.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/kuraga.html"/>
+  </url>
+  <url>
+    <loc>https://agasanjar.github.io/FIRALIS_EXPORT/en/products/dried-apricots.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/kuraga.html"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://agasanjar.github.io/FIRALIS_EXPORT/uz/products/turshak.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agasanjar.github.io/FIRALIS_EXPORT/en/products/dried-apricots.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/kuraga.html"/>
   </url>
   <url>
     <loc>https://agasanjar.github.io/FIRALIS_EXPORT/products/izyum-korichnevyy.html</loc>
     <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/izyum-korichnevyy.html"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://agasanjar.github.io/FIRALIS_EXPORT/uz/products/mayiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agasanjar.github.io/FIRALIS_EXPORT/en/products/raisins.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/izyum-korichnevyy.html"/>
+  </url>
+  <url>
+    <loc>https://agasanjar.github.io/FIRALIS_EXPORT/uz/products/mayiz.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/izyum-korichnevyy.html"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://agasanjar.github.io/FIRALIS_EXPORT/uz/products/mayiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agasanjar.github.io/FIRALIS_EXPORT/en/products/raisins.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/izyum-korichnevyy.html"/>
+  </url>
+  <url>
+    <loc>https://agasanjar.github.io/FIRALIS_EXPORT/en/products/raisins.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/izyum-korichnevyy.html"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://agasanjar.github.io/FIRALIS_EXPORT/uz/products/mayiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agasanjar.github.io/FIRALIS_EXPORT/en/products/raisins.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/izyum-korichnevyy.html"/>
   </url>
   <url>
     <loc>https://agasanjar.github.io/FIRALIS_EXPORT/products/chernosliv.html</loc>
     <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/chernosliv.html"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://agasanjar.github.io/FIRALIS_EXPORT/uz/products/olxori-qoqi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agasanjar.github.io/FIRALIS_EXPORT/en/products/prunes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/chernosliv.html"/>
+  </url>
+  <url>
+    <loc>https://agasanjar.github.io/FIRALIS_EXPORT/uz/products/olxori-qoqi.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/chernosliv.html"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://agasanjar.github.io/FIRALIS_EXPORT/uz/products/olxori-qoqi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agasanjar.github.io/FIRALIS_EXPORT/en/products/prunes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/chernosliv.html"/>
+  </url>
+  <url>
+    <loc>https://agasanjar.github.io/FIRALIS_EXPORT/en/products/prunes.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/chernosliv.html"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://agasanjar.github.io/FIRALIS_EXPORT/uz/products/olxori-qoqi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agasanjar.github.io/FIRALIS_EXPORT/en/products/prunes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agasanjar.github.io/FIRALIS_EXPORT/products/chernosliv.html"/>
   </url>
   <url>
     <loc>https://agasanjar.github.io/FIRALIS_EXPORT/oripov-sanjar.html</loc>
     <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agasanjar.github.io/FIRALIS_EXPORT/oripov-sanjar.html"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://agasanjar.github.io/FIRALIS_EXPORT/uz/oripov-sanjar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agasanjar.github.io/FIRALIS_EXPORT/en/oripov-sanjar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agasanjar.github.io/FIRALIS_EXPORT/oripov-sanjar.html"/>
+  </url>
+  <url>
+    <loc>https://agasanjar.github.io/FIRALIS_EXPORT/uz/oripov-sanjar.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agasanjar.github.io/FIRALIS_EXPORT/oripov-sanjar.html"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://agasanjar.github.io/FIRALIS_EXPORT/uz/oripov-sanjar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agasanjar.github.io/FIRALIS_EXPORT/en/oripov-sanjar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agasanjar.github.io/FIRALIS_EXPORT/oripov-sanjar.html"/>
+  </url>
+  <url>
+    <loc>https://agasanjar.github.io/FIRALIS_EXPORT/en/oripov-sanjar.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agasanjar.github.io/FIRALIS_EXPORT/oripov-sanjar.html"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://agasanjar.github.io/FIRALIS_EXPORT/uz/oripov-sanjar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agasanjar.github.io/FIRALIS_EXPORT/en/oripov-sanjar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agasanjar.github.io/FIRALIS_EXPORT/oripov-sanjar.html"/>
   </url>
 </urlset>
